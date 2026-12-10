@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "SoulmaskSoftware2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "daqk-c192"
+}

@@ -1,0 +1,15 @@
+{
+  "build": "fv94-dbe0ef",
+  "stack": [
+    "php",
+    "bash",
+    "go"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 713,
+  "rev": "fah4-d707"
+}
